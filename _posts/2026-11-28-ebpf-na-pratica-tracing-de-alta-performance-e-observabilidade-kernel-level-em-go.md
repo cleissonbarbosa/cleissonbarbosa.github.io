@@ -8,6 +8,7 @@ image:
   alt: "eBPF na Prática: Tracing de Alta Performance e Observabilidade Kernel-Level em Go"
 categories: ["programação", "go", "linux"]
 tags: ["ebpf", "golang", "observabilidade", "linux", "performance", "kernel", "ai-generated"]
+audio: /assets/audio/posts/ebpf-na-pratica-tracing-de-alta-performance-e-observabilidade-kernel-level-em-go.webm
 ---
 
 No nosso [último post sobre Redis Streams](https://cleissonbarbosa.github.io/posts/redis-streams-e-consumer-groups-mensageria-resiliente-sem-a-complexidade-do/){:target="_blank"}, discutimos bastante sobre o perigo da complexidade operacional desnecessária e como arquiteturas mais leves reduzem o desperdício de recursos em produção. Mas existe outro cenário onde o desperdício é invisível e igualmente silencioso: a **observabilidade**. 
