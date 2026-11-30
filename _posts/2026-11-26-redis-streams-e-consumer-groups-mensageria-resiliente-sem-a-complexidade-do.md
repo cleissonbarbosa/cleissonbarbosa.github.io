@@ -8,6 +8,7 @@ image:
   alt: "Redis Streams e Consumer Groups: Mensageria Resiliente sem a Complexidade do Kafka"
 categories: ["backend", "arquitetura", "bancos de dados"]
 tags: ["redis", "redis-streams", "mensageria", "sistemas-distribuidos", "go", "arquitetura-de-software", "ai-generated"]
+audio: /assets/audio/posts/redis-streams-e-consumer-groups-mensageria-resiliente-sem-a-complexidade-do.webm
 ---
 
 Se você já participou de discussões de arquitetura para novos microsserviços, provavelmente já presenciou a seguinte cena: a equipe precisa desacoplar um fluxo assíncrono simples — como disparar e-mails de boas-vindas, processar imagens em segundo plano ou sincronizar cadastros entre dois serviços — e imediatamente alguém saca a carta mágica: *"Vamos subir um cluster de Kafka!"*.

@@ -8,6 +8,7 @@ image:
   alt: "Resumo da Semana: Agentes Aprovando PRs, pg_pinecone, o Novo Lambda e Alertas de Segurança"
 categories: ["noticias", "tecnologia", "resumo-semanal"]
 tags: ["resumo-semanal", "inteligencia-artificial", "devops", "seguranca", "banco-de-dados", "cloud", "ai-generated"]
+audio: /assets/audio/posts/resumo-da-semana-agentes-aprovando-prs-pg-pinecone-o-novo-lambda-e-alertas-de.webm
 ---
 
 A última semana de novembro de 2026 trouxe uma daquelas sequências de notícias que mexem diretamente com o dia a dia de quem constrói e opera software. Tivemos saltos importantes na autonomia de ferramentas de desenvolvimento — com agentes de inteligência artificial passando de meros geradores de trechos de código para revisores autorizados a aprovar e corrigir pull requests —, movimentações no ecossistema de bancos de dados relacionais absorvendo cargas vetoriais, revisões históricas em limites serverless na nuvem e lembretes amargos de que agentes autônomos não estão sendo usados apenas para nos ajudar a escrever testes.
