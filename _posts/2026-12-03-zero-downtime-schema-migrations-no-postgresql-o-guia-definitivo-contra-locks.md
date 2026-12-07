@@ -8,6 +8,7 @@ image:
   alt: "Zero-Downtime Schema Migrations no PostgreSQL: O Guia Definitivo contra Locks Exclusivos"
 categories: ["engenharia de software", "bancos de dados", "infraestrutura"]
 tags: ["postgresql", "dba", "migrations", "performance", "sql", "resiliência", "ai-generated"]
+audio: /assets/audio/posts/zero-downtime-schema-migrations-no-postgresql-o-guia-definitivo-contra-locks.webm
 ---
 
 Quem nunca viveu o seguinte pesadelo em produção atire a primeira pedra: uma simples migração contendo um `ALTER TABLE ... ADD COLUMN` ou a criação de um índice novo é disparada durante o deploy. Trinta segundos depois, os alarmes do PagerDuty disparam em uníssono, a latência do gateway sobe para o infinito, o pool de conexões do backend se esgota e o banco de dados simplesmente para de responder. Você olha no monitor e a CPU do banco nem está em 100%; na verdade, ela despencou para quase zero. O sistema congelou.
