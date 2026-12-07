@@ -8,6 +8,7 @@ image:
   alt: "Resumo da Semana: Crise na Criptografia Web, AWS re:Invent 2026 e Avanço dos Agentes de IA"
 categories: ["noticias", "tecnologia", "resumo-semanal"]
 tags: ["resumo-semanal", "criptografia", "inteligencia-artificial", "aws", "github", "engenharia-de-software", "ai-generated"]
+audio: /assets/audio/posts/resumo-da-semana-crise-na-criptografia-web-aws-re-invent-2026-e-avanco-dos.webm
 ---
 
 Se a sua semana foi agitada tentando fechar sprints ou ajustar pipelines, segure o café porque o cenário global de tecnologia entre 29 de novembro e 6 de dezembro de 2026 trouxe tremores de terra reais na fundação da segurança da informação e na infraestrutura de software.

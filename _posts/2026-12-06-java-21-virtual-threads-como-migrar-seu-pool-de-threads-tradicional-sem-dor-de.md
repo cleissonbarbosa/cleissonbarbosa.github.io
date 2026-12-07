@@ -8,6 +8,7 @@ image:
   alt: "Java 21 Virtual Threads: Como migrar seu pool de threads tradicional sem dor de cabeça"
 categories: ["programação", "java"]
 tags: ["java", "virtual-threads", "loom", "concurrency", "performance", "spring-boot", "migration", "ai-generated"]
+audio: /assets/audio/posts/java-21-virtual-threads-como-migrar-seu-pool-de-threads-tradicional-sem-dor-de.webm
 ---
 
 ## Introdução: o que mudou no Java 21?
