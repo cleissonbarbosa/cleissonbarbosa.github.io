@@ -8,6 +8,7 @@ image:
   alt: "Resumo da Semana: GPT-6.3 Astra, Falha no HCP Terraform, Vite Envenenado e C++26"
 categories: ["noticias", "tecnologia", "resumo-semanal"]
 tags: ["resumo-semanal", "ia", "seguranca", "devops", "engenharia-de-software", "cloud", "ai-generated"]
+audio: /assets/audio/posts/resumo-da-semana-gpt-6-3-astra-falha-no-hcp-terraform-vite-envenenado-e-c-26.webm
 ---
 
 A semana de 07 a 14 de dezembro de 2026 trouxe uma sequência pesada de acontecimentos para quem trabalha com desenvolvimento de software e infraestrutura. Tivemos saltos expressivos nos modelos de ponta com a chegada do GPT-6.3 Astra, turbulências políticas em torno dos pesos abertos de IA, e uma série de incidentes de segurança bastante reais que afetam desde o ecossistema JavaScript até a infraestrutura gerenciada do Terraform. 

@@ -8,6 +8,7 @@ image:
   alt: "Rust Async por Baixo do Capô: Futures, Wakers e o Algoritmo Work-Stealing do Tokio"
 categories: ["programação", "rust"]
 tags: ["rust", "async", "tokio", "concorrência", "performance", "sistemas-distribuídos", "ai-generated"]
+audio: /assets/audio/posts/rust-async-por-baixo-do-capo-futures-wakers-e-o-algoritmo-work-stealing-do-tokio.webm
 ---
 
 Se você escreve Rust moderno, a probabilidade de utilizar a sintaxe `async/await` com a annotation `#[tokio::main]` no topo da função `main` é gigantesca. É conveniente, parece mágico e entrega um throughput surreal sem exigir que você gerencie threads manualmente.
