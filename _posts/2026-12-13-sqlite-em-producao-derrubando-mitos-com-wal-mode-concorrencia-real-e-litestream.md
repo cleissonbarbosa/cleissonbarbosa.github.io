@@ -8,6 +8,7 @@ image:
   alt: "SQLite em Produção: Derrubando Mitos com WAL Mode, Concorrência Real e Litestream"
 categories: ["banco de dados", "arquitetura", "backend"]
 tags: ["sqlite", "wal", "litestream", "performance", "go", "infraestrutura", "ai-generated"]
+audio: /assets/audio/posts/sqlite-em-producao-derrubando-mitos-com-wal-mode-concorrencia-real-e-litestream.webm
 ---
 
 Existe um reflexo quase pavloviano na arquitetura de software moderna: se um novo serviço precisa persistir dados, a primeira reação da equipe costuma ser provisionar uma instância gerenciada de PostgreSQL ou MySQL na nuvem. Em muitos casos, essa escolha é plenamente justificável. Em muitos outros, no entanto, ela introduz uma montanha de complexidade operacional, latência de rede adicional (a infame sobretaxa de 1 a 3 ms por query para cruzar a VPC), custos fixos de instâncias ociosas e pools de conexões delicados.
