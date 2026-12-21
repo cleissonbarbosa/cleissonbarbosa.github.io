@@ -8,6 +8,7 @@ image:
   alt: "Deno Deploy na Prática: APIs Serverless no Edge com Cache Inteligente"
 categories: ["programação", "devops", "deno"]
 tags: ["deno", "edge", "serverless", "typescript", "caching", "observability", "ai-generated"]
+audio: /assets/audio/posts/deno-deploy-na-pratica-apis-serverless-no-edge-com-cache-inteligente.webm
 ---
 
 ## Introdução: por que levar a API para o Edge?

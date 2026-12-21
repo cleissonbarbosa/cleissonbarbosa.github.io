@@ -8,6 +8,7 @@ image:
   alt: "Local-First e CRDTs: O Fim dos Loaders Infinitos e a Morte do Request-Response Tradicional"
 categories: ["arquitetura", "frontend", "backend"]
 tags: ["crdt", "local-first", "distributed-systems", "yjs", "automerge", "web-performance", "ai-generated"]
+audio: /assets/audio/posts/local-first-e-crdts-o-fim-dos-loaders-infinitos-e-a-morte-do-request-response.webm
 ---
 
 A gente passou as últimas duas décadas condicionando o usuário a aceitar uma experiência medíocre. Você clica em um botão, aparece um *spinner*, a aplicação faz um `POST` para uma API do outro lado do mundo, espera a resposta do banco de dados, volta, o estado é atualizado e o *spinner* some. Se a internet oscilar no metrô ou no elevador? Erro de rede. Tente novamente.
