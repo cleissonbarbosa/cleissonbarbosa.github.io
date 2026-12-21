@@ -8,6 +8,7 @@ image:
   alt: "Resumo da Semana: A Revolta Contra a Anthropic, Vulnerabilidades em LiteLLM e o Fim do Anna's Archive"
 categories: ["noticias", "tecnologia", "resumo-semanal"]
 tags: ["resumo-semanal", "inteligencia-artificial", "seguranca", "devops", "cloud", "open-source", "ai-generated"]
+audio: /assets/audio/posts/resumo-da-semana-a-revolta-contra-a-anthropic-vulnerabilidades-em-litellm-e-o.webm
 ---
 
 A terceira semana de dezembro de 2026 escancarou uma tensão que vinha sendo cozinhada em banho-maria nos últimos meses: o abismo crescente entre as promessas corporativas de segurança em inteligência artificial e a realidade pragmática de quem realmente constrói software. Tivemos uma rebelião silenciosa (e às vezes barulhenta) de desenvolvedores contra modelos excessivamente castrados, incidentes graves de segurança mirando exatamente as novas camadas de proxy de IA e repositórios open source, lições duras sobre persistência de dados na nuvem e marcos importantes na engenharia de software de agentes autônomos.
