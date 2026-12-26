@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(45)">
+      <path d="M0 0V9" stroke="#221e37" stroke-width="4"/>
+    </pattern>
+    <g id="keys" fill="#fff2ce">
+      <circle r="10"/>
+      <circle cx="33" r="10"/>
+      <circle cx="66" r="10"/>
+      <circle cx="99" r="10"/>
+      <circle cx="132" r="10"/>
+    </g>
+  </defs>
+  <rect width="900" height="600" fill="#fb704c"/>
+  <ellipse cx="474" cy="433" rx="274" ry="32" fill="url(#hatch)"/>
+  <g stroke="#221e37" stroke-width="7" stroke-linejoin="round">
+    <path d="M180 223H720M259 208v-65H122"/>
+    <rect x="171" y="197" width="27" height="51" rx="7" fill="#fff2ce"/>
+    <rect x="702" y="197" width="27" height="51" rx="7" fill="#fff2ce"/>
+    <rect x="226" y="197" width="448" height="57" rx="15" fill="#221e37"/>
+    <path d="M305 248V34h242l48 48v166Z" fill="#fff2ce"/>
+    <path d="M547 34v48h48" fill="#fb704c"/>
+    <path d="M338 73h164" stroke-width="15"/>
+    <path d="M339 111h104m-104 24h104m-104 24h77m-77 26h104"/>
+    <rect x="470" y="108" width="91" height="77" fill="#83cabb" stroke-width="5"/>
+    <circle cx="494" cy="130" r="10" fill="#fff2ce" stroke="none"/>
+    <path d="m471 182 27-28 12 12 23-30 28 33v15Z" fill="#221e37" stroke="none"/>
+    <path d="M224 263q0-15 15-15h422q15 0 15 15l29 150q4 24-19 24H214q-23 0-19-24Z" fill="#83cabb"/>
+    <path d="M260 307h380l20 97H240Z" fill="#221e37"/>
+    <path d="M292 221H608M413 221l20 24m54-24-20 24"/>
+    <rect x="419" y="224" width="62" height="60" rx="5" fill="#221e37"/>
+    <path d="M432 254h36m-18-18v36" stroke="#fff2ce"/>
+  </g>
+  <use href="#keys" x="301" y="328"/>
+  <use href="#keys" x="466" y="328"/>
+  <use href="#keys" x="286" y="356"/>
+  <use href="#keys" x="451" y="356"/>
+  <circle cx="616" cy="356" r="10" fill="#fb704c"/>
+  <rect x="352" y="378" width="196" height="14" rx="5" fill="#fff2ce"/>
+</svg>

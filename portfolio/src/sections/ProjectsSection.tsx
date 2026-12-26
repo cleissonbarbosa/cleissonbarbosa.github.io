@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import { FadeIn } from '../components/FadeIn';
 import { LiveProjectButton } from '../components/LiveProjectButton';
 import { RepositoryLink } from '../components/RepositoryLink';
-import { projects, type Picture, type Project, type ProjectName } from '../content';
+import { projects, type Picture, type Project } from '../content';
 
 // The spec's clamp() heights, reduced on short screens so that a pinned card
 // (offset, header and padding take about 456px) still fits in the viewport.
@@ -12,19 +12,22 @@ const TOP_HEIGHT =
   'h-[max(110px,min(clamp(130px,16vw,230px),calc((100svh_-_456px)*0.42)))]';
 const BOTTOM_HEIGHT =
   'h-[max(140px,min(clamp(160px,22vw,340px),calc((100svh_-_456px)*0.58)))]';
-type CardImageProps = { project: ProjectName; picture: Picture; className: string };
+
+type CardImageProps = { project: Project; picture: Picture; className: string };
 
 function CardImage({ project, picture, className }: CardImageProps) {
+  const frame = project.wideScreenshots
+    ? 'rounded-2xl bg-white sm:rounded-[32px]'
+    : 'rounded-[40px] sm:rounded-[50px] md:rounded-[60px]';
+  const fit = project.wideScreenshots ? 'object-contain' : 'object-cover';
+
   return (
-    <RepositoryLink
-      project={project}
-      className={`relative w-full rounded-[40px] sm:rounded-[50px] md:rounded-[60px] ${className}`}
-    >
+    <RepositoryLink project={project.name} className={`relative w-full ${frame} ${className}`}>
       <img
         src={picture.src}
         alt={picture.alt}
         loading="lazy"
-        className={`h-full w-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-[1.03] ${picture.cropFromTop ? 'object-top' : ''}`}
+        className={`h-full w-full motion-safe:transition-transform motion-safe:group-hover:scale-[1.03] ${fit} ${picture.cropFromTop ? 'object-top' : ''}`}
       />
     </RepositoryLink>
   );
@@ -42,6 +45,9 @@ function ProjectCard({ project, index, total, progress }: ProjectCardProps) {
   const targetScale = 1 - (total - 1 - index) * 0.03;
   const scale = useTransform(progress, [index / total, 1], [1, targetScale]);
   const [top, bottom, tall] = project.pictures;
+  const thumbnail = project.wideScreenshots ? 'max-sm:h-auto max-sm:aspect-[2/1]' : '';
+  const smallPair = project.wideScreenshots ? 'sm:w-2/5 sm:flex-col' : 'w-2/5 flex-col';
+  const largeImage = project.wideScreenshots ? 'max-sm:aspect-video sm:w-3/5' : 'w-3/5';
 
   return (
     <li className="sticky top-24 h-[85vh] md:top-32">
@@ -69,15 +75,14 @@ function ProjectCard({ project, index, total, progress }: ProjectCardProps) {
           <LiveProjectButton href={project.href} projectName={project.name} />
         </div>
 
-        <div className="flex gap-3 md:gap-4">
-          <div className="flex w-2/5 flex-col gap-3 md:gap-4">
-            <CardImage project={project.name} picture={top} className={TOP_HEIGHT} />
-            <CardImage project={project.name} picture={bottom} className={BOTTOM_HEIGHT} />
+        <div className={`flex gap-3 md:gap-4 ${project.wideScreenshots ? 'max-sm:flex-col' : ''}`}>
+          <div className={`flex gap-3 md:gap-4 ${smallPair}`}>
+            <CardImage project={project} picture={top} className={`${TOP_HEIGHT} ${thumbnail}`} />
+            <CardImage project={project} picture={bottom} className={`${BOTTOM_HEIGHT} ${thumbnail}`} />
           </div>
-          {/* Absolute, so the left column alone sets the height of the row. */}
-          <div className="relative w-3/5">
+          <div className={`relative ${largeImage}`}>
             <div className="absolute inset-0">
-              <CardImage project={project.name} picture={tall} className="h-full" />
+              <CardImage project={project} picture={tall} className="h-full" />
             </div>
           </div>
         </div>
