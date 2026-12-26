@@ -17,9 +17,6 @@ from generate_post.adapters.repositories.file_post_repository import (
 )
 from generate_post.config.constants import TIMEZONE
 from generate_post.config.env_config import EnvConfig
-from generate_post.core.use_cases.generate_post_use_case import (
-    GeneratePostUseCase,
-)
 from generate_post.core.use_cases.generate_weekly_digest_use_case import (
     GenerateWeeklyDigestUseCase,
 )
@@ -36,16 +33,11 @@ def _setup_logging() -> None:
 
 
 def _parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Gerador de posts para o blog")
-    parser.add_argument(
-        "--weekly-digest",
-        action="store_true",
-        help="Gera um resumo semanal de notícias a partir de feeds e do Hacker News",
-    )
+    parser = argparse.ArgumentParser(description="Gera o resumo semanal de notícias do blog")
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Só monta e imprime o prompt (coletando as notícias, no resumo); "
+        help="Só coleta as notícias e imprime o prompt; "
         "não chama modelos de IA nem grava arquivos",
     )
     return parser.parse_args()
@@ -67,25 +59,15 @@ def main():
             [GeminiTextGenerator(env_config=env), CloudflareTextGenerator(env_config=env)]
         )
 
-        if args.weekly_digest:
-            use_case = GenerateWeeklyDigestUseCase(
-                post_repository=post_repository,
-                text_generator=text_generator,
-                image_generator=image_generator,
-                news_source=FeedNewsSource(),
-            )
-        else:
-            use_case = GeneratePostUseCase(
-                post_repository=post_repository,
-                text_generator=text_generator,
-                image_generator=image_generator,
-            )
+        use_case = GenerateWeeklyDigestUseCase(
+            post_repository=post_repository,
+            text_generator=text_generator,
+            image_generator=image_generator,
+            news_source=FeedNewsSource(),
+        )
 
         if args.dry_run:
-            if args.weekly_digest:
-                prompt, _ = use_case.build_prompt(datetime.now(TIMEZONE))
-            else:
-                prompt = use_case.build_prompt()
+            prompt, _ = use_case.build_prompt(datetime.now(TIMEZONE))
             print(prompt)
             sys.exit(0)
 

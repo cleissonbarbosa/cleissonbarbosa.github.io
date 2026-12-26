@@ -36,7 +36,7 @@ jobs:
 
       - name: Gerar resumo semanal
         id: generate_digest
-        run: python generate_post.py --weekly-digest
+        run: python generate_post.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CF_AI_API_KEY: ${{ secrets.CF_AI_API_KEY }}
