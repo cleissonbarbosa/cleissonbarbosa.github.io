@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <path id="flake" d="M0-42V42M-14-34 0-20l14-14M-14 34 0 20l14 14"/>
+    <path id="bar" d="m0 0 8-8h50l8 8-8 8H8Z"/>
+    <g id="three">
+      <use href="#bar"/>
+      <use href="#bar" y="66"/>
+      <use href="#bar" y="132"/>
+      <use href="#bar" transform="translate(66 0) rotate(90)"/>
+    </g>
+    <path id="air" d="M0 0v48c0 100-135 84-135 158"/>
+    <pattern id="vents" width="26" height="10" patternUnits="userSpaceOnUse">
+      <path d="M1 0v10" stroke="#bde7d4" stroke-width="6"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="600" fill="#bde7d4"/>
+  <g transform="translate(420 76) skewX(-6)" fill="#123733" stroke="#bde7d4" stroke-width="3">
+    <use href="#three"/>
+    <use href="#bar" transform="translate(0 66) rotate(90)"/>
+    <use href="#three" x="86"/>
+    <use href="#bar" transform="translate(152 66) rotate(90)"/>
+    <circle cx="187" cy="9" r="17" fill="none" stroke="#123733" stroke-width="9"/>
+  </g>
+  <g transform="translate(306 141)" stroke="#123733" stroke-width="7" stroke-linecap="round">
+    <use href="#flake"/>
+    <use href="#flake" transform="rotate(60)"/>
+    <use href="#flake" transform="rotate(-60)"/>
+  </g>
+  <g stroke="#0a7370" stroke-width="12">
+    <use href="#air" x="318" y="250"/>
+    <use href="#air" x="356" y="250"/>
+    <use href="#air" x="394" y="250"/>
+    <use href="#air" x="432" y="250"/>
+    <use href="#air" x="470" y="250"/>
+    <use href="#air" x="508" y="250"/>
+    <use href="#air" x="546" y="250"/>
+    <use href="#air" x="584" y="250"/>
+    <use href="#air" x="622" y="250"/>
+    <use href="#air" x="660" y="250"/>
+    <use href="#air" x="698" y="250"/>
+  </g>
+  <path d="M0 249H900V292H0Z" fill="#123733"/>
+  <path d="M0 258H900V282H0Z" fill="url(#vents)"/>
+  <path d="M0 306H900" stroke="#123733" stroke-width="6"/>
+</svg>

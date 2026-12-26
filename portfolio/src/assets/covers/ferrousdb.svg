@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <g id="page">
+      <path d="M242 360v22c0 71 378 71 378 0v-22" fill="#34112f" stroke="#f6eaca" stroke-width="4"/>
+      <ellipse cx="431" cy="360" rx="189" ry="54" fill="#00b8bd" stroke="#f6eaca" stroke-width="4"/>
+    </g>
+    <path id="mane" d="M-55 349C320 349 200 100 519 55"/>
+  </defs>
+  <rect width="900" height="600" fill="#34112f"/>
+  <circle cx="590" cy="206" r="174" fill="#fa5f43"/>
+  <g transform="translate(12 8) scale(.96)">
+    <g stroke="#00b8bd" stroke-width="5">
+      <use href="#mane" y="-129"/>
+      <use href="#mane" y="-115"/>
+      <use href="#mane" y="-101"/>
+      <use href="#mane" y="-87"/>
+      <use href="#mane" y="-73"/>
+      <use href="#mane" y="-59"/>
+      <use href="#mane" y="-45"/>
+      <use href="#mane" y="-31"/>
+      <use href="#mane" y="-17"/>
+      <use href="#mane" y="-3"/>
+      <use href="#mane" y="11"/>
+    </g>
+    <use href="#page" y="34"/>
+    <use href="#page" y="12"/>
+    <use href="#page" y="-10"/>
+    <path d="M289 346C246 240 353 112 496 77L544 35l-3 49 41-33-9 59q50 33 61 76l52 64-12 41-40 12-91-62c-40 20-52 54 9 115-68 41-209 36-263-10Z" fill="#f6eaca" stroke="#34112f" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M292 346c-31-112 52-211 202-258-59 61-39 106-26 120-93 46-122 104-120 157Z" fill="#34112f"/>
+    <path d="M486 216c-69 38-120 94-129 151q100 25 187-9-87-81-20-123Z" fill="#00b8bd"/>
+    <path d="M383 304q48 36 139 34M400 281q49 30 105 28" stroke="#34112f" stroke-width="7"/>
+    <path d="M538 84q-65 51-54 119l151 77M576 104l-36-20" stroke="#34112f" stroke-width="11"/>
+    <path d="M551 147q46-2 55 30-36 5-55-30ZM657 254q-19-8-12 14l15 6Z" fill="#34112f"/>
+    <circle cx="485" cy="206" r="22" fill="#fa5f43" stroke="#34112f" stroke-width="7"/>
+  </g>
+</svg>

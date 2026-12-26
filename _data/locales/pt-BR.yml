@@ -1,6 +1,10 @@
 # Site-specific strings, merged by Jekyll on top of the theme's pt-BR locale.
 # Only keys the theme lacks or leaves in English belong here.
 
+tabs:
+  home: Início
+  blog: Blog
+
 panel:
   trending_tags: Tags em alta
 

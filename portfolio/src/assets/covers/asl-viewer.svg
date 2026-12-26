@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <pattern id="stripes" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <path d="M0 0V11" stroke="#18232b" stroke-width="6"/>
+    </pattern>
+    <path id="arrow" d="m-14-18 30 18-30 18Z" fill="#18232b"/>
+    <g id="task" fill="#fff1cb" stroke="#18232b" stroke-width="7">
+      <rect x="-51" y="-39" width="102" height="78" rx="14"/>
+      <path d="M-19-14h38m-38 14h38m-38 14h24" stroke-width="5"/>
+    </g>
+    <path id="fork" d="M-32 238H266Q312 238 312 192V161Q312 107 366 107H564Q619 107 619 162V183Q619 238 674 238H940"/>
+  </defs>
+  <rect width="900" height="600" fill="#ffb52c"/>
+  <g stroke-width="8" stroke="#18232b">
+    <use href="#fork"/>
+    <use href="#fork" transform="translate(0 476) scale(1 -1)"/>
+    <path d="M534 369H548Q578 369 578 339V269Q578 238 547 238H448Q418 238 418 269V312" stroke-dasharray="13 10"/>
+  </g>
+  <circle cx="190" cy="238" r="27" fill="#18232b"/>
+  <path d="M298 183 353 238 298 293 243 238Z" fill="#fff1cb" stroke="#18232b" stroke-width="8"/>
+  <path d="M298 216 320 238 298 260 276 238Z" fill="#18232b"/>
+  <use href="#arrow" x="378" y="107"/>
+  <use href="#arrow" x="371" y="369"/>
+  <use href="#arrow" x="552" y="107"/>
+  <use href="#arrow" transform="translate(418 307) rotate(90)"/>
+  <use href="#task" x="461" y="107"/>
+  <rect x="397" y="332" width="137" height="75" rx="37.5" fill="#ffb52c"/>
+  <rect x="397" y="332" width="137" height="75" rx="37.5" fill="url(#stripes)" stroke="#18232b" stroke-width="8"/>
+  <circle cx="697" cy="238" r="39" fill="#ffb52c" stroke="#18232b" stroke-width="8"/>
+  <circle cx="697" cy="238" r="23" fill="#18232b"/>
+  <path d="M80 87H0m88 20H0m98 20H0M825 349h75m-83 20h83m-93 20h93" stroke="#18232b" stroke-width="6"/>
+</svg>

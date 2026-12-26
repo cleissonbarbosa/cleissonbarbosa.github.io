@@ -14,6 +14,10 @@ _site
 # NPM dependencies
 node_modules
 package-lock.json
+!portfolio/package-lock.json
+
+# Portfolio build, published by _plugins/portfolio.rb
+portfolio/dist
 
 # IDE configurations
 .idea

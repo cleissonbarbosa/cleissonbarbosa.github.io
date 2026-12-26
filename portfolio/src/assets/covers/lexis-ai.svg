@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs>
+    <pattern id="screen" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.5" fill="#d0e9ff"/>
+      <circle cx="8" cy="8" r="2.5" fill="#d0e9ff"/>
+    </pattern>
+    <path id="hand" d="M383 486 378 435C374 405 332 377 326 319L318 262C314 231 320 214 338 210Q352 206 365 221C360 180 379 165 407 178Q413 139 453 148L452 49C451 10 504 6 509 46L531 250C534 269 542 277 562 263L636 213C675 188 700 222 670 253L586 338C563 364 561 387 531 406L539 466Z"/>
+    <circle id="joint" r="10" fill="#173ab4" stroke="#f3eedb" stroke-width="3"/>
+  </defs>
+  <rect width="900" height="600" fill="#173ab4"/>
+  <g transform="translate(29 28) scale(.91) rotate(-9 465 260)">
+    <use href="#hand" x="-122" y="-34" fill="none" stroke="#98c7f8" stroke-width="3"/>
+    <use href="#hand" x="-61" y="-17" fill="url(#screen)"/>
+    <use href="#hand" fill="#f3eedb"/>
+    <g fill="none" stroke="#173ab4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m364 219 20 65q4 26-17 28M407 178l24 91q5 31-33 28l-14-8M453 148l21 102q8 38-42 28M476 272q32-2 45-19M456 368q10-58 77-76" stroke-width="6"/>
+      <path d="m443 422-84-117-17-62m101 179-32-140-23-71m55 211 12-150-17-94m5 244 63-161-18-115-10-97M343 243l45-32 50-33 50-32M443 422l101-107 56-46 55-37M506 261l38 54" stroke-width="3.5"/>
+    </g>
+    <use href="#joint" x="342" y="243"/>
+    <use href="#joint" x="359" y="305"/>
+    <use href="#joint" x="388" y="211"/>
+    <use href="#joint" x="411" y="282"/>
+    <use href="#joint" x="438" y="178"/>
+    <use href="#joint" x="455" y="272"/>
+    <use href="#joint" x="478" y="49"/>
+    <use href="#joint" x="488" y="146"/>
+    <use href="#joint" x="506" y="261"/>
+    <use href="#joint" x="544" y="315"/>
+    <use href="#joint" x="600" y="269"/>
+    <use href="#joint" x="655" y="232"/>
+    <use href="#joint" x="443" y="422"/>
+  </g>
+</svg>

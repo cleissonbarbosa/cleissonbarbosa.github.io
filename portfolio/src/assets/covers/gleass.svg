@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <path id="wave" d="M-35-80C140 235 235 290 448 154S791 61 950 252"/>
+    <g id="band">
+      <use href="#wave"/>
+      <use href="#wave" y="23"/>
+      <use href="#wave" y="46"/>
+      <use href="#wave" y="69"/>
+    </g>
+    <clipPath id="lens">
+      <rect x="-240" y="-122" width="480" height="244" rx="122"/>
+    </clipPath>
+    <path id="bend" d="M-320-110C-120 160 136-210 299 9"/>
+    <g id="refraction">
+      <use href="#bend"/>
+      <use href="#bend" y="31"/>
+      <use href="#bend" y="62"/>
+    </g>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#251b35"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="600" fill="#f6aec2"/>
+  <g stroke="#251b35" stroke-width="11">
+    <use href="#band" y="-35"/>
+    <use href="#band" y="57"/>
+    <use href="#band" y="149"/>
+  </g>
+  <g transform="translate(467 222) rotate(-24)">
+    <rect x="-244" y="-91" width="488" height="248" rx="124" fill="url(#dots)"/>
+    <rect x="-243" y="-125" width="486" height="250" rx="125" fill="#f9ecda" stroke="#251b35" stroke-width="6"/>
+    <g clip-path="url(#lens)" stroke="#251b35" stroke-width="17">
+      <use href="#refraction" y="-130"/>
+      <use href="#refraction" y="-37"/>
+      <use href="#refraction" y="56"/>
+      <use href="#refraction" y="149"/>
+    </g>
+    <rect x="-229" y="-111" width="458" height="222" rx="111" stroke="#f9ecda" stroke-width="7"/>
+    <path d="M-204-22Q-185-89-113-89H-33M176 65q-26 22-61 22" stroke="#f9ecda" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>

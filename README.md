@@ -1,3 +1,22 @@
+# cleissonbarbosa.github.io
+
+O site tem duas partes, publicadas juntas no GitHub Pages:
+
+| Endereço                                           | O que é   | Onde fica                                     |
+| -------------------------------------------------- | --------- | --------------------------------------------- |
+| `/`                                                | Portfólio | `portfolio/` (React, TypeScript e Tailwind)   |
+| `/blog/`, `/posts/`, `/categories/`, `/tags/` etc. | Blog      | restante do repositório (Jekyll com o Chirpy) |
+
+Textos, links e imagens do portfólio ficam em `portfolio/src/content.ts`.
+
+```shell
+bash tools/run.sh               # site inteiro em http://127.0.0.1:4000
+npm --prefix portfolio run dev  # só o portfólio, com atualização instantânea
+bash tools/test.sh              # build de produção e verificação dos links
+```
+
+O `_plugins/portfolio.rb` copia o build do portfólio (`portfolio/dist`) para a raiz do site.
+
 # Chirpy Starter
 
 [![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;

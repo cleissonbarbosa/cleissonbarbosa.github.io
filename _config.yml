@@ -145,6 +145,8 @@ pwa:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
 paginate: 10
+# The post list lives in blog/index.html; "/" is the portfolio (see _plugins/portfolio.rb).
+paginate_path: /blog/page:num/
 
 # The base URL of your site
 baseurl: ""
@@ -215,6 +217,7 @@ exclude:
   - "*.gemspec"
   - docs
   - tools
+  - portfolio # _plugins/portfolio.rb adds its build output
   - generate_post
   - generate_post.py
   - README.md
