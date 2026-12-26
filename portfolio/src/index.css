@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Kanit's heavy weights are about 10% narrower than Arial Bold. Matching that keeps the
+   one-line heading on screen while Kanit loads, or if it never does. */
+@font-face {
+  font-family: 'Kanit Fallback';
+  font-weight: 800 900;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'),
+    local('Roboto Bold'), local('Roboto-Bold');
+  size-adjust: 89%;
+}
+
+/* Without this face, lighter text would borrow the bold one above. */
+@font-face {
+  font-family: 'Kanit Fallback';
+  font-weight: 100 700;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Roboto'),
+    local('Roboto-Regular');
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    background: #0c0c0c;
+  }
+
+  body {
+    margin: 0;
+    font-family: theme('fontFamily.sans');
+  }
+
+  :focus-visible {
+    outline: 2px solid #d7e2ea;
+    outline-offset: 4px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+.hero-heading {
+  background: linear-gradient(180deg, #646973 0%, #bbccd7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-stage {
+  container-type: size;
+  flex: 1;
+  display: grid;
+  place-items: center;
+  margin-block: 1rem;
+}
+
+/* Leave room around the avatar for the magnetic motion. */
+.hero-portrait {
+  position: relative;
+  width: min(96vw, 84cqh, 680px);
+}
+
+.hero-portrait::before {
+  content: '';
+  position: absolute;
+  inset: -5% -45%;
+  background:
+    radial-gradient(ellipse 35% 50% at 35% 50%, #4486d92b, transparent),
+    radial-gradient(ellipse 35% 50% at 65% 50%, #cf713022, transparent);
+  pointer-events: none;
+}
+
+@media (max-aspect-ratio: 3/5) {
+  .hero-greeting {
+    font-size: 21vw;
+    line-height: 0.85;
+  }
+}
+
+@media (min-width: 560px) and (min-aspect-ratio: 6/5) {
+  .hero-stage {
+    margin-block: -4vw 1.5rem;
+  }
+
+  .hero-portrait {
+    width: min(45vw, 84cqh, 680px);
+  }
+
+  .hero-actions {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+  }
+
+  .hero-actions p {
+    max-width: min(21vw, 260px);
+  }
+
+  .hero-actions .contact-button {
+    font-size: clamp(0.75rem, 1.4vw, 1rem);
+    padding-inline: min(3vw, 3rem);
+  }
+}
+
+.contact-button {
+  background: linear-gradient(123deg, #18011f 7%, #b600a8 37%, #7621b0 72%, #be4c00 100%);
+  box-shadow:
+    0px 4px 4px rgba(181, 1, 167, 0.25),
+    4px 4px 12px #7721b1 inset;
+  outline: 2px solid #fff;
+  outline-offset: -3px;
+}
+
+/* The outline is part of the resting look, so focus moves it outside the pill. */
+.contact-button:focus-visible {
+  outline-offset: 4px;
+}

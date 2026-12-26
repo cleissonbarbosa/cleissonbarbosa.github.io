@@ -2,7 +2,11 @@
 
 source "https://rubygems.org"
 
-# _layouts/post.html is a copy of the theme's layout: re-sync it when bumping this.
+# These are copies of the theme's files: re-sync them when bumping this.
+#   _layouts/post.html
+#   _includes/{sidebar,topbar,post-paginator}.html
+#   assets/js/data/swconf.js
+#   assets/img/favicons/site.webmanifest
 gem "jekyll-theme-chirpy", "~> 7.6.0"
 
 gem "html-proofer", "~> 5.0", group: :test

@@ -57,6 +57,7 @@ main() {
   read_baseurl
 
   # build
+  bash "$(dirname "$0")/build-portfolio.sh"
   JEKYLL_ENV=production bundle exec jekyll b \
     -d "$SITE_DIR$_baseurl" -c "$_config"
 

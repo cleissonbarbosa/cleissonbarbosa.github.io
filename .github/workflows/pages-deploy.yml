@@ -57,6 +57,17 @@ jobs:
           ruby-version: 3.4
           bundler-cache: true
 
+      - name: Setup Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: portfolio/package-lock.json
+
+      # Must run before Jekyll: _plugins/portfolio.rb publishes the result as "/".
+      - name: Build portfolio
+        run: bash tools/build-portfolio.sh
+
       - name: Build site
         run: bundle exec jekyll b -d "_site${{ steps.pages.outputs.base_path }}"
         env:
