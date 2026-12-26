@@ -1,6 +1,7 @@
 // Every text, link and image of the portfolio. The sections only do layout.
 
 import aegisCover from './assets/covers/aegis.svg';
+import articleCover from './assets/covers/article-generator.svg';
 import aslCover from './assets/covers/asl-viewer.svg';
 import ferrousCover from './assets/covers/ferrousdb.svg';
 import gleassCover from './assets/covers/gleass.svg';
@@ -14,6 +15,9 @@ import lambdaKey from './assets/profile/lambda.webp';
 import aegis1 from './assets/projects/aegis-1.webp';
 import aegis2 from './assets/projects/aegis-2.webp';
 import aegis3 from './assets/projects/aegis-3.webp';
+import articleText from './assets/projects/article-generator-1.webp';
+import articleImage from './assets/projects/article-generator-2.webp';
+import articleResult from './assets/projects/article-generator-3.webp';
 import asl1 from './assets/projects/asl-viewer-1.webp';
 import asl2 from './assets/projects/asl-viewer-2.webp';
 import asl3 from './assets/projects/asl-viewer-3.webp';
@@ -36,7 +40,8 @@ export const repositories = {
   'ASL Viewer': 'https://github.com/cleissonbarbosa/asl-viewer',
   'Lexis AI': 'https://github.com/cleissonbarbosa/lexis-ai',
   gleass: 'https://github.com/cleissonbarbosa/gleass',
-  'Midea AC Linux': 'https://github.com/cleissonbarbosa/midea-ac-linux'
+  'Midea AC Linux': 'https://github.com/cleissonbarbosa/midea-ac-linux',
+  'Article Generator': 'https://github.com/cleissonbarbosa/article-generator'
 };
 
 export type ProjectName = keyof typeof repositories;
@@ -45,6 +50,8 @@ export type Project = {
   name: ProjectName;
   category: string;
   href: string;
+  /** Keep wide screenshots intact and stack the result below them on phones. */
+  wideScreenshots?: boolean;
   /** Left column (top, bottom), then the tall one on the right. */
   pictures: [Picture, Picture, Picture];
 };
@@ -80,7 +87,12 @@ export const marqueeRows: [Cover[], Cover[]] = [
   [
     { name: 'Lexis AI', src: lexisCover, alt: 'Mão com pontos de rastreamento dos dedos', lightTitle: true },
     { name: 'gleass', src: gleassCover, alt: 'Lente que desvia as linhas de uma onda' },
-    { name: 'Midea AC Linux', src: mideaCover, alt: 'Controle do ar-condicionado em 23 graus' }
+    { name: 'Midea AC Linux', src: mideaCover, alt: 'Controle do ar-condicionado em 23 graus' },
+    {
+      name: 'Article Generator',
+      src: articleCover,
+      alt: 'Máquina de escrever com blocos de texto e imagem do Gutenberg'
+    }
   ]
 ];
 
@@ -160,6 +172,17 @@ export const projects: Project[] = [
       { src: asl1, alt: 'Símbolo do ASL Viewer, um átomo com um fluxo no centro' },
       { src: asl2, alt: 'Fluxo mostrado nos temas claro, escuro, alto contraste e suave' },
       { src: asl3, alt: 'Fluxo do AWS Step Functions com ramos paralelos expandidos' }
+    ]
+  },
+  {
+    name: 'Article Generator',
+    category: 'Plugin para gerar textos e imagens no WordPress',
+    href: `${repositories['Article Generator']}#gutenberg-block`,
+    wideScreenshots: true,
+    pictures: [
+      { src: articleText, alt: 'Bloco do Gutenberg com tema do artigo e contexto em português' },
+      { src: articleImage, alt: 'Bloco de geração de imagem com opção de salvar na biblioteca de mídia' },
+      { src: articleResult, alt: 'Artigo sobre cavalos com a imagem ao lado do texto no editor' }
     ]
   }
 ];
