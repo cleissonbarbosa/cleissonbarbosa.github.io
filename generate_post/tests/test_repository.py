@@ -25,7 +25,7 @@ class FilePostRepositoryTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.posts_dir = Path(self.tmp.name) / "_posts"
-        self.repo = FilePostRepository(posts_dir=self.posts_dir)
+        self.repo = FilePostRepository()
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -60,20 +60,6 @@ class FilePostRepositoryTest(unittest.TestCase):
         self.assertEqual(json.loads(fields["tags"]), ["a: b", "[x]", "ai-generated"])
         self.assertEqual(json.loads(fields["description"]), 'Descrição com "aspas"')
         self.assertEqual(fields["date"], "2026-10-18 19:05:00 -0300")
-
-    def test_recent_posts_newest_first_without_footer(self):
-        self._save("2026-10-01-velho.md", "Velho")
-        self._save("2026-10-18-novo.md", 'Novo "post"')
-        (self.posts_dir / "2026-09-01-antigo.md").write_text(
-            '---\ntitle: "Antigo à mão"\n---\n\nTexto antigo\n', encoding="utf-8"
-        )
-
-        posts = self.repo.get_recent_posts(limit=2)
-
-        self.assertEqual([p.title for p in posts], ['Novo "post"', "Velho"])
-        self.assertEqual(posts[0].filename, "_posts/2026-10-18-novo.md")
-        self.assertEqual(posts[0].content, BODY.strip())
-        self.assertEqual(self.repo.get_recent_posts(limit=5)[-1].title, "Antigo à mão")
 
 
 if __name__ == "__main__":

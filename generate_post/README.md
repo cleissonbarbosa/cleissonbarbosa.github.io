@@ -1,9 +1,8 @@
 # Generate Post
 
-Sistema que gera os posts do blog com IA, usando só APIs com plano gratuito.
+Sistema que gera o resumo semanal de notícias do blog com IA, usando só APIs com plano gratuito.
 
-- **Post técnico** (quarta e sábado): o modelo escolhe um tema diferente dos 15 posts mais recentes e escreve o post completo.
-- **Resumo semanal** (domingo): coleta as notícias da semana no Hacker News e em feeds RSS de tecnologia, e o modelo escreve o resumo citando cada notícia como `[n]`. As citações viram links para a URL original, e a seção "Fontes" lista só o que foi citado.
+Todo domingo, coleta as notícias da semana no Hacker News e em feeds RSS de tecnologia, e o modelo escreve o resumo citando cada notícia como `[n]`. As citações viram links para a URL original, e a seção "Fontes" lista só o que foi citado.
 
 ## Provedores
 
@@ -31,20 +30,19 @@ No plano Workers Free há 10.000 neurons por dia. Uma imagem no `flux-2-klein-9b
 ## Uso
 
 ```bash
-python generate_post.py                  # post técnico
-python generate_post.py --weekly-digest  # resumo semanal
-python generate_post.py --weekly-digest --dry-run  # imprime o prompt com as notícias, sem chamar IA
+python generate_post.py            # gera o resumo semanal
+python generate_post.py --dry-run  # imprime o prompt com as notícias, sem chamar IA
 ```
 
 Para atualizar modelos ou feeds, edite as listas `_MODELS` em `adapters/api/` e `_FEEDS` em `adapters/news/feed_news_source.py`.
 
 ## Estrutura
 
-- `core/use_cases/prompts.py`: persona, regras e formato de saída dos prompts
+- `core/use_cases/prompts.py`: persona, regras e formato de saída do prompt
 - `core/use_cases/drafts.py`: validação do JSON, slug e links das citações
 - `adapters/api/`: Gemini, Workers AI (texto e imagem) e a cadeia de fallback
 - `adapters/news/`: coleta de notícias
-- `adapters/repositories/file_post_repository.py`: leitura e escrita dos arquivos em `_posts/`
+- `adapters/repositories/file_post_repository.py`: escrita dos arquivos em `_posts/`
 
 ## Testes
 
@@ -54,4 +52,4 @@ python -m unittest discover -s generate_post/tests -t .
 
 ## Integração com GitHub Actions
 
-Os workflows `generate-post.yml` e `generate-weekly-digest.yml` rodam o script e leem as saídas gravadas no arquivo da variável `GITHUB_OUTPUT`.
+O workflow `generate-weekly-digest.yml` roda o script e lê as saídas gravadas no arquivo da variável `GITHUB_OUTPUT`.

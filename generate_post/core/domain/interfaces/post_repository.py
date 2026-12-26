@@ -9,7 +9,3 @@ class PostRepositoryInterface(ABC):
     @abstractmethod
     def save_post(self, post: Post) -> bool:
         """Salva um post no repositório"""
-
-    @abstractmethod
-    def get_recent_posts(self, limit: int) -> list[Post]:
-        """Recupera os posts mais recentes, do mais novo para o mais antigo"""
