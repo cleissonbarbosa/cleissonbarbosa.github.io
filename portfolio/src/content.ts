@@ -7,6 +7,7 @@ import ferrousCover from './assets/covers/ferrousdb.svg';
 import gleassCover from './assets/covers/gleass.svg';
 import lexisCover from './assets/covers/lexis-ai.svg';
 import mideaCover from './assets/covers/midea-ac-linux.svg';
+import pfipCover from './assets/covers/pfip.svg';
 import aegisCloud from './assets/profile/aegis.webp';
 import aslAtom from './assets/profile/asl-viewer.webp';
 import portrait from './assets/profile/cleisson-bone.webp';
@@ -24,6 +25,9 @@ import asl3 from './assets/projects/asl-viewer-3.webp';
 import ferrous1 from './assets/projects/ferrousdb-1.webp';
 import ferrous2 from './assets/projects/ferrousdb-2.webp';
 import ferrous3 from './assets/projects/ferrousdb-3.webp';
+import pfipPositions from './assets/projects/pfip-1.webp';
+import pfipIncome from './assets/projects/pfip-2.webp';
+import pfipOverview from './assets/projects/pfip-3.webp';
 
 export type Picture = {
   src: string;
@@ -41,7 +45,8 @@ export const repositories = {
   'Lexis AI': 'https://github.com/cleissonbarbosa/lexis-ai',
   gleass: 'https://github.com/cleissonbarbosa/gleass',
   'Midea AC Linux': 'https://github.com/cleissonbarbosa/midea-ac-linux',
-  'Article Generator': 'https://github.com/cleissonbarbosa/article-generator'
+  'Article Generator': 'https://github.com/cleissonbarbosa/article-generator',
+  PFIP: 'https://github.com/cleissonbarbosa/pfip'
 };
 
 export type ProjectName = keyof typeof repositories;
@@ -82,7 +87,13 @@ export const marqueeRows: [Cover[], Cover[]] = [
   [
     { name: 'AEGIS', src: aegisCover, alt: 'Rota de um incidente em vermelho na rede de serviços' },
     { name: 'FerrousDB', src: ferrousCover, alt: 'Cavalo sobre discos de armazenamento', lightTitle: true },
-    { name: 'ASL Viewer', src: aslCover, alt: 'Fluxo com dois caminhos e um ciclo de nova tentativa' }
+    { name: 'ASL Viewer', src: aslCover, alt: 'Fluxo com dois caminhos e um ciclo de nova tentativa' },
+    {
+      name: 'PFIP',
+      src: pfipCover,
+      alt: 'Símbolo do PFIP entre um gráfico de composição e uma linha de evolução do patrimônio',
+      lightTitle: true
+    }
   ],
   [
     { name: 'Lexis AI', src: lexisCover, alt: 'Mão com pontos de rastreamento dos dedos', lightTitle: true },
@@ -183,6 +194,17 @@ export const projects: Project[] = [
       { src: articleText, alt: 'Bloco do Gutenberg com tema do artigo e contexto em português' },
       { src: articleImage, alt: 'Bloco de geração de imagem com opção de salvar na biblioteca de mídia' },
       { src: articleResult, alt: 'Artigo sobre cavalos com a imagem ao lado do texto no editor' }
+    ]
+  },
+  {
+    name: 'PFIP',
+    category: 'Painel de patrimônio e investimentos (dados fictícios)',
+    href: `${repositories.PFIP}#experimentar-com-dados-fictícios`,
+    wideScreenshots: true,
+    pictures: [
+      { src: pfipPositions, alt: 'Participação de cada classe de ativos na carteira de demonstração' },
+      { src: pfipIncome, alt: 'Proventos mensais com destaque para os dividendos de setembro' },
+      { src: pfipOverview, alt: 'Evolução do patrimônio e valor da carteira investível com dados fictícios' }
     ]
   }
 ];

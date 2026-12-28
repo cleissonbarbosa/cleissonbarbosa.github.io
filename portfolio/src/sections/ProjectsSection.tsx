@@ -50,10 +50,10 @@ function ProjectCard({ project, index, total, progress }: ProjectCardProps) {
   const largeImage = project.wideScreenshots ? 'max-sm:aspect-video sm:w-3/5' : 'w-3/5';
 
   return (
-    <li className="sticky top-24 h-[85vh] md:top-32">
+    <li className="sticky top-24 min-h-[85vh] md:top-32" style={{ paddingTop: index * 28 }}>
       <motion.article
         className="relative mx-auto max-w-7xl origin-top rounded-[40px] border-2 border-mist bg-ink px-4 pb-4 pt-8 sm:rounded-[50px] sm:p-6 md:rounded-[60px] md:p-8"
-        style={{ top: index * 28, scale: reducedMotion ? 1 : scale }}
+        style={{ scale: reducedMotion ? 1 : scale }}
       >
         <div className="mb-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-4 px-2 sm:mb-6 md:px-4">
           <div className="flex min-w-0 items-center gap-4 sm:gap-6 md:gap-8">
@@ -106,7 +106,8 @@ export function ProjectsSection() {
         </h2>
       </FadeIn>
 
-      <ul ref={listRef}>
+      {/* Equal rows keep the stacked edges aligned when the last card needs extra room. */}
+      <ul ref={listRef} className="grid auto-rows-fr grid-cols-1">
         {projects.map((project, index) => (
           <ProjectCard
             key={project.name}
